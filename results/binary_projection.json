@@ -1,0 +1,17 @@
+{
+  "assay": "binary_projection",
+  "seed_base": 12755601523891765314,
+  "n_per_class": 500,
+  "separation": 1.000000,
+  "n_trials": 10,
+  "theoretical_full_bayes_accuracy": 0.691462,
+  "by_dimension": [
+    {"n_dims": 2, "random_dir_best_binary_fixed_mean": 0.611700, "random_dir_best_binary_signed_mean": 0.671300, "random_dir_single_coord0_mean": 0.619100, "random_dir_rms_single_bayes": 0.638163, "random_dir_multivariate_cv5_mean": 0.692700, "f1_aligned_binary_coord0_mean": 0.673000, "f1_aligned_multivariate_cv5_mean": 0.695100, "eq1_k10_state_fraction": 0.010000, "f1_k10_entropy_fraction": 0.150515},
+    {"n_dims": 5, "random_dir_best_binary_fixed_mean": 0.621300, "random_dir_best_binary_signed_mean": 0.636400, "random_dir_single_coord0_mean": 0.570400, "random_dir_rms_single_bayes": 0.588468, "random_dir_multivariate_cv5_mean": 0.687300, "f1_aligned_binary_coord0_mean": 0.668800, "f1_aligned_multivariate_cv5_mean": 0.687600, "eq1_k10_state_fraction": 1.000000e-5, "f1_k10_entropy_fraction": 0.060206},
+    {"n_dims": 10, "random_dir_best_binary_fixed_mean": 0.602000, "random_dir_best_binary_signed_mean": 0.619800, "random_dir_single_coord0_mean": 0.546400, "random_dir_rms_single_bayes": 0.562816, "random_dir_multivariate_cv5_mean": 0.686900, "f1_aligned_binary_coord0_mean": 0.666900, "f1_aligned_multivariate_cv5_mean": 0.683900, "eq1_k10_state_fraction": 1.000000e-10, "f1_k10_entropy_fraction": 0.030103},
+    {"n_dims": 20, "random_dir_best_binary_fixed_mean": 0.590000, "random_dir_best_binary_signed_mean": 0.605200, "random_dir_single_coord0_mean": 0.549700, "random_dir_rms_single_bayes": 0.544510, "random_dir_multivariate_cv5_mean": 0.689900, "f1_aligned_binary_coord0_mean": 0.673400, "f1_aligned_multivariate_cv5_mean": 0.685900, "eq1_k10_state_fraction": 1.000000e-20, "f1_k10_entropy_fraction": 0.015051},
+    {"n_dims": 50, "random_dir_best_binary_fixed_mean": 0.551200, "random_dir_best_binary_signed_mean": 0.571800, "random_dir_single_coord0_mean": 0.522900, "random_dir_rms_single_bayes": 0.528186, "random_dir_multivariate_cv5_mean": 0.669200, "f1_aligned_binary_coord0_mean": 0.674800, "f1_aligned_multivariate_cv5_mean": 0.673700, "eq1_k10_state_fraction": 1.000000e-50, "f1_k10_entropy_fraction": 0.006021},
+    {"n_dims": 100, "random_dir_best_binary_fixed_mean": 0.549300, "random_dir_best_binary_signed_mean": 0.559600, "random_dir_single_coord0_mean": 0.522400, "random_dir_rms_single_bayes": 0.519939, "random_dir_multivariate_cv5_mean": 0.658800, "f1_aligned_binary_coord0_mean": 0.672400, "f1_aligned_multivariate_cv5_mean": 0.652100, "eq1_k10_state_fraction": 1.000000e-100, "f1_k10_entropy_fraction": 0.003010},
+    {"n_dims": 200, "random_dir_best_binary_fixed_mean": 0.537800, "random_dir_best_binary_signed_mean": 0.549900, "random_dir_single_coord0_mean": 0.523500, "random_dir_rms_single_bayes": 0.514102, "random_dir_multivariate_cv5_mean": 0.618500, "f1_aligned_binary_coord0_mean": 0.667900, "f1_aligned_multivariate_cv5_mean": 0.608500, "eq1_k10_state_fraction": 1.000000e-200, "f1_k10_entropy_fraction": 0.001505}
+  ]
+}

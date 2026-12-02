@@ -1,0 +1,45 @@
+{
+  "assay": "analytical_scales",
+  "paper": "BioSystems 258 (2025) 105608",
+  "physical_constants": {
+    "k_B_J_per_K": 1.380649e-23,
+    "hbar_J_s": 1.054572e-34,
+    "T_phys_K": 310.000000,
+    "k_B_T_J": 4.280012e-21,
+    "E_Landauer_exact_J": 2.966678e-21,
+    "E_Landauer_published_J": 3.000000e-21,
+    "E_Landauer_pub_rel_diff": 0.011232,
+    "E_ATP_J": 5.000000e-20,
+    "E_ATP_over_E_Landauer_exact": 16.853867,
+    "E_ATP_over_E_Landauer_pub": 16.666667,
+    "E_ATP_ratio_published": 17,
+    "E_vesicle_J": 1.000000e-19,
+    "E_vesicle_over_E_Landauer_exact": 33.707734,
+    "E_photo_coherence_J": 1.000000e-21,
+    "E_photo_coherence_over_E_Landauer_exact": 0.337077,
+    "sub_landauer_window_lo_J": 1.000000e-22,
+    "sub_landauer_window_hi_J": 3.000000e-21
+  },
+  "johnson_nyquist_check_sec6_1": {
+    "published_voltage_noise_V": 1.0e-10,
+    "V_rms_1MOhm_100Hz_V": 1.308436e-6,
+    "V_rms_10MOhm_1kHz_V": 1.308436e-5,
+    "V_rms_100MOhm_1kHz_V": 4.137638e-5,
+    "implied_R_times_df_for_1e_10V_Ohm_Hz": 0.584111
+  },
+  "eq1_vs_f1_table": [
+    {"n": 2, "k": 10, "eq1_state_fraction": 0.010000, "eq1_log10": -2.000000, "microstate_entropy_bits": 6.643856, "f1_max_entropy_fraction": 0.150515, "log10_f1_over_eq1": 1.177580},
+    {"n": 5, "k": 10, "eq1_state_fraction": 1.000000e-5, "eq1_log10": -5.000000, "microstate_entropy_bits": 16.609640, "f1_max_entropy_fraction": 0.060206, "log10_f1_over_eq1": 3.779640},
+    {"n": 10, "k": 10, "eq1_state_fraction": 1.000000e-10, "eq1_log10": -10.000000, "microstate_entropy_bits": 33.219281, "f1_max_entropy_fraction": 0.030103, "log10_f1_over_eq1": 8.478610},
+    {"n": 20, "k": 10, "eq1_state_fraction": 1.000000e-20, "eq1_log10": -20.000000, "microstate_entropy_bits": 66.438562, "f1_max_entropy_fraction": 0.015051, "log10_f1_over_eq1": 18.177580},
+    {"n": 50, "k": 10, "eq1_state_fraction": 1.000000e-50, "eq1_log10": -50.000000, "microstate_entropy_bits": 166.096405, "f1_max_entropy_fraction": 0.006021, "log10_f1_over_eq1": 47.779640},
+    {"n": 100, "k": 10, "eq1_state_fraction": 1.000000e-100, "eq1_log10": -100.000000, "microstate_entropy_bits": 332.192809, "f1_max_entropy_fraction": 0.003010, "log10_f1_over_eq1": 97.478610},
+    {"n": 200, "k": 10, "eq1_state_fraction": 1.000000e-200, "eq1_log10": -200.000000, "microstate_entropy_bits": 664.385619, "f1_max_entropy_fraction": 0.001505, "log10_f1_over_eq1": 197.177580}
+  ],
+  "eq5_specification_bits": [
+    {"n": 10, "L_over_dx": 10.000000, "I_required_bits": 33.219281, "E_min_if_all_erased_J": 9.855092e-20},
+    {"n": 100, "L_over_dx": 10.000000, "I_required_bits": 332.192809, "E_min_if_all_erased_J": 9.855092e-19},
+    {"n": 100, "L_over_dx": 1000.000000, "I_required_bits": 996.578428, "E_min_if_all_erased_J": 2.956527e-18},
+    {"n": 1000, "L_over_dx": 1000.000000, "I_required_bits": 9965.784285, "E_min_if_all_erased_J": 2.956527e-17}
+  ]
+}
