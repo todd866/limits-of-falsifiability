@@ -2,6 +2,8 @@
 
 **2026 edition:** a rewrite of this paper as I would write it today, with AI-assisted checking. See [`2026-edition/`](2026-edition/) ([PDF](2026-edition/falsifiability_2026.pdf)). The published article remains the version of record.
 
+**Work in progress:** what this line of work is growing into is in the [Workshop](https://github.com/todd866/workshop).
+
 **Published in BioSystems 258, 105608 (2025)**
 
 [![DOI](https://img.shields.io/badge/DOI-10.1016/j.biosystems.2025.105608-blue)](https://doi.org/10.1016/j.biosystems.2025.105608)
